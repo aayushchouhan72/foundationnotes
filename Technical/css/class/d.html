@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .nav ul {
+        overflow: auto;
+      }
+      .nav li {
+        float: left;
+        list-style: none;
+      }
+      .nav li a {
+        padding: 3px;
+        text-decoration: none;
+        color: black;
+        margin: 5px 5px;
+      }
+      .search {
+        float: right;
+        padding: 12px 15px;
+      }
+      .nav input {
+        border: 2px solid black;
+        width: 25px;
+      }
+      .nav li a:hover {
+        color: rgb(134, 186, 130);
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="nav">
+      <ul>
+        <li><a href="">home</a></li>
+        <li><a href="">about us</a></li>
+        <li><a href="">services</a></li>
+        <li><a href="">contact us</a></li>
+        <div>
+          <input type="text" name="search" id="search" class="search" />
+        </div>
+      </ul>
+    </nav>
+  </body>
+</html>

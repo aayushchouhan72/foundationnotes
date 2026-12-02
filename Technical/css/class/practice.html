@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #img {
+        width: 500px;
+        height: 300px;
+        /* filter: blur(50px); */
+        /* filter: brightness(30%); */
+        /* filter: contrast(180%); */
+        /* filter: grayscale(70%); */
+        /* filter: invert(10%); */
+        /* filter: opacity(90%); */
+        /* filter: saturate(20%); */
+        /* filter: sepia(180deg); */
+        /* filter: hue-rotate(90deg); */
+        /* filter: drop-shadow(5px 5px 4px black); */
+        /* filter: drop-shadow(30); */
+      }
+    </style>
+  </head>
+  <body>
+    <img
+      src="https://i.pinimg.com/736x/4b/a6/b3/4ba6b3b0f16a1d88d2152eba1883f10c.jpg"
+      alt=""
+      id="img"
+    />
+  </body>
+</html>
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Filter Properties</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+        text-align: center;
+      }
+
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      .box {
+        background-color: white;
+        padding: 15px;
+        border-radius: 10px;
+      }
+
+      img {
+        width: 250px;
+        height: 170px;
+        object-fit: cover;
+        border-radius: 5px;
+      }
+
+      /* 1. Original Image */
+      .original {
+        filter: none;
+      }
+
+      /* 2. Blur */
+      .blur {
+        filter: blur(5px);
+      }
+
+      /* 3. Brightness */
+      .brightness {
+        filter: brightness(150%);
+      }
+
+      /* 4. Contrast */
+      .contrast {
+        filter: contrast(200%);
+      }
+
+      /* 5. Grayscale */
+      .grayscale {
+        filter: grayscale(100%);
+      }
+
+      /* 6. Invert */
+      .invert {
+        filter: invert(100%);
+      }
+
+      /* 7. Opacity */
+      .opacity {
+        filter: opacity(50%);
+      }
+
+      /* 8. Saturate */
+      .saturate {
+        filter: saturate(300%);
+      }
+
+      /* 9. Sepia */
+      .sepia {
+        filter: sepia(100%);
+      }
+
+      /* 10. Hue Rotate */
+      .hue {
+        filter: hue-rotate(180deg);
+      }
+
+      /* 11. Drop Shadow */
+      .shadow {
+        filter: drop-shadow(5px 5px 10px black);
+      }
+
+      /* 12. Multiple Filters */
+      .multiple {
+        filter: brightness(120%) contrast(150%) saturate(200%);
+      }
+
+      /* 13. Hover Effect */
+      .hover {
+        filter: grayscale(100%);
+        transition: filter 0.5s;
+      }
+
+      .hover:hover {
+        filter: grayscale(0%);
+      }
+
+      /* 14. Custom SVG Filter */
+      .custom {
+        filter: url("#customFilter");
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>CSS Filter Properties</h1>
+
+    <!-- Custom SVG Filter -->
+    <svg width="0" height="0">
+      <filter id="customFilter">
+        <feGaussianBlur stdDeviation="3" />
+      </filter>
+    </svg>
+
+    <div class="container">
+      <div class="box">
+        <h3>Original Image</h3>
+        <img src="image.png" class="original" />
+        <p>filter: none;</p>
+      </div>
+
+      <div class="box">
+        <h3>Blur</h3>
+        <img src="image.png" class="blur" />
+        <p>blur(5px)</p>
+      </div>
+
+      <div class="box">
+        <h3>Brightness</h3>
+        <img src="image.png" class="brightness" />
+        <p>brightness(150%)</p>
+      </div>
+
+      <div class="box">
+        <h3>Contrast</h3>
+        <img src="image.png" class="contrast" />
+        <p>contrast(200%)</p>
+      </div>
+
+      <div class="box">
+        <h3>Grayscale</h3>
+        <img src="image.png" class="grayscale" />
+        <p>grayscale(100%)</p>
+      </div>
+
+      <div class="box">
+        <h3>Invert</h3>
+        <img src="image.png" class="invert" />
+        <p>invert(100%)</p>
+      </div>
+
+      <div class="box">
+        <h3>Opacity</h3>
+        <img src="image.png" class="opacity" />
+        <p>opacity(50%)</p>
+      </div>
+
+      <div class="box">
+        <h3>Saturate</h3>
+        <img src="image.png" class="saturate" />
+        <p>saturate(300%)</p>
+      </div>
+
+      <div class="box">
+        <h3>Sepia</h3>
+        <img src="image.png" class="sepia" />
+        <p>sepia(100%)</p>
+      </div>
+
+      <div class="box">
+        <h3>Hue Rotate</h3>
+        <img src="image.png" class="hue" />
+        <p>hue-rotate(180deg)</p>
+      </div>
+
+      <div class="box">
+        <h3>Drop Shadow</h3>
+        <img src="image.png" class="shadow" />
+        <p>drop-shadow(5px 5px 10px black)</p>
+      </div>
+
+      <div class="box">
+        <h3>Multiple Filters</h3>
+        <img src="image.png" class="multiple" />
+        <p>Brightness + Contrast + Saturate</p>
+      </div>
+
+      <div class="box">
+        <h3>Hover Effect</h3>
+        <img src="image.png" class="hover" />
+        <p>Move your mouse over the image</p>
+      </div>
+
+      <div class="box">
+        <h3>Custom SVG Filter</h3>
+        <img src="image.png" class="custom" />
+        <p>url("#customFilter")</p>
+      </div>
+    </div>
+  </body>
+</html>
