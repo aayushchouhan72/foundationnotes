@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dropdown Navigation Bar</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: #48b5c7;
+        font-family: Arial, sans-serif;
+      }
+
+      nav {
+        width: 92%;
+        margin: 25px auto;
+        background-color: #101820;
+        border-bottom: 5px solid chocolate;
+        box-shadow: 3px 5px 5px #333;
+      }
+
+      nav ul {
+        list-style: none;
+      }
+
+      .menu {
+        display: flex;
+      }
+
+      .menu > li {
+        flex: 1;
+        position: relative;
+        border-right: 2px solid gray;
+      }
+
+      li a {
+        display: block;
+        text-decoration: none;
+        color: white;
+        font-size: 25px;
+        padding: 18px 25px;
+      }
+
+      li a:hover {
+        background-color: chocolate;
+      }
+
+      /* Dropdown Menu */
+      .dropdown {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #34454d;
+        box-shadow: 4px 4px 5px #222;
+      }
+
+      .dropdown li {
+        border: 1px solid chocolate;
+      }
+
+      /* Show dropdown on hover */
+      .menu li:hover > .dropdown {
+        display: block;
+      }
+
+      .menu > li:hover > a {
+        background-color: chocolate;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <ul class="menu">
+        <li><a href="#">Home</a></li>
+
+        <li><a href="#">About</a></li>
+
+        <li>
+          <a href="#">Product</a>
+
+          <ul class="dropdown">
+            <li><a href="#">Product 1</a></li>
+            <li><a href="#">Product 2</a></li>
+            <li><a href="#">Product 3</a></li>
+            <li><a href="#">Product 4</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#">Services</a></li>
+
+        <li><a href="#">Contact</a></li>
+
+        <li><a href="#">Users</a></li>
+
+        <li><a href="#">Login</a></li>
+      </ul>
+    </nav>
+  </body>
+</html>

@@ -3,39 +3,6 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <style>
-      #img {
-        width: 500px;
-        height: 300px;
-        /* filter: blur(50px); */
-        /* filter: brightness(30%); */
-        /* filter: contrast(180%); */
-        /* filter: grayscale(70%); */
-        /* filter: invert(10%); */
-        /* filter: opacity(90%); */
-        /* filter: saturate(20%); */
-        /* filter: sepia(180deg); */
-        /* filter: hue-rotate(90deg); */
-        /* filter: drop-shadow(5px 5px 4px black); */
-        /* filter: drop-shadow(30); */
-      }
-    </style>
-  </head>
-  <body>
-    <img
-      src="https://i.pinimg.com/736x/4b/a6/b3/4ba6b3b0f16a1d88d2152eba1883f10c.jpg"
-      alt=""
-      id="img"
-    />
-  </body>
-</html>
-
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CSS Filter Properties</title>
 
     <style>
@@ -134,23 +101,11 @@
       .hover:hover {
         filter: grayscale(0%);
       }
-
-      /* 14. Custom SVG Filter */
-      .custom {
-        filter: url("#customFilter");
-      }
     </style>
   </head>
 
   <body>
     <h1>CSS Filter Properties</h1>
-
-    <!-- Custom SVG Filter -->
-    <svg width="0" height="0">
-      <filter id="customFilter">
-        <feGaussianBlur stdDeviation="3" />
-      </filter>
-    </svg>
 
     <div class="container">
       <div class="box">
@@ -229,12 +184,6 @@
         <h3>Hover Effect</h3>
         <img src="image.png" class="hover" />
         <p>Move your mouse over the image</p>
-      </div>
-
-      <div class="box">
-        <h3>Custom SVG Filter</h3>
-        <img src="image.png" class="custom" />
-        <p>url("#customFilter")</p>
       </div>
     </div>
   </body>

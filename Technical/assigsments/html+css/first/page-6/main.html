@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CSS Box Design</title>
+
+    <style>
+      body {
+        background-color: lightgray;
+      }
+
+      .container {
+        width: 350px;
+        background-color: orange;
+        border: 2px solid brown;
+        border-radius: 200px 200px 0px 0px;
+        margin: 20px auto;
+        padding: 170px 20px 20px;
+      }
+
+      .box {
+        height: 110px;
+        border: 3px dashed white;
+        border-radius: 5px;
+        box-shadow: 5px 5px 15px white;
+        margin-bottom: 30px;
+        text-align: center;
+        line-height: 110px;
+        font-size: 45px;
+      }
+
+      #mca {
+        background-color: red;
+        color: white;
+      }
+
+      #bca {
+        background-color: yellow;
+        color: black;
+      }
+
+      #bba {
+        background-color: green;
+        color: yellow;
+        margin-bottom: 0px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="box" id="mca">MCA</div>
+
+      <div class="box" id="bca">BCA</div>
+
+      <div class="box" id="bba">BBA</div>
+    </div>
+  </body>
+</html>
