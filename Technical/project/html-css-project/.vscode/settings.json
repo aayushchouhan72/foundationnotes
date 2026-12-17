@@ -1,0 +1,14 @@
+{
+  "editor.quickSuggestions": {
+    "strings": "on"
+  },
+  "editor.suggestOnTriggerCharacters": true,
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+  "tailwindCSS.emmetCompletions": true,
+  "tailwindCSS.suggestions": true,
+  "tailwindCSS.hovers": true,
+  "tailwindCSS.validate": true,
+  "tailwindCSS.experimental.configFile": "styles.css"
+}
